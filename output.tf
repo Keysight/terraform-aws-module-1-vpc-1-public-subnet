@@ -16,6 +16,7 @@ output "PublicSubnet" {
 	value = {
 		"availability_zone" : aws_subnet.PublicSubnet.availability_zone
 		"id" : aws_subnet.PublicSubnet.id
+		"name" : aws_subnet.PublicSubnet.tags["Name"]
 	}
 }
 
